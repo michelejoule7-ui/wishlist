@@ -13,7 +13,7 @@ const wishlistData = {
         {
             "title": "RHUN - Sneakers 2020 Treble Black Nylon",
             "link": "https://rhun.eu/products/sneakers-2020-treble-black-canvas-2?variant=43153619714187",
-            "image": "https://rhun.eu/cdn/shop/files/IMG_8634.jpg?v=1746011476&width=3000"
+            "image": "https://d3vfig6e0r0snz.cloudfront.net/rcYjnYuenaTH5vyDF/images/products/6f0ccdde1062c093e89cbe620de99cd2.webp"
         },
         {
             "title": "HOTO Cordless Vacuum and Blower",
