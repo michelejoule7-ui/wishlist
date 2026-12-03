@@ -36,11 +36,6 @@ const wishlistData = {
             "image": "https://m.media-amazon.com/images/I/71EnQ0Oen8L._AC_AIweblab1392912,T3_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock"
         },
         {
-            "title": "Emalloru - Affondare con stile",
-            "link": "https://amzn.eu/d/0faNrLix",
-            "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51la8ZpMjfL._SL1500_.jpg"
-        },
-        {
             "title": "Logitech MX Master 4 - Mouse",
             "link": "https://amzn.eu/d/0bXzkMX9",
             "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61d2doM6U8L._AC_SL1500_.jpg"
