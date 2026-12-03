@@ -16,9 +16,9 @@ const wishlistData = {
             "image": "https://d3vfig6e0r0snz.cloudfront.net/rcYjnYuenaTH5vyDF/images/products/6f0ccdde1062c093e89cbe620de99cd2.webp"
         },
         {
-            "title": "HOTO Cordless Vacuum and Blower",
-            "link": "https://amzn.eu/d/0i8iEbTa",
-            "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71D2wEKmS+L._AC_SL1500_.jpg"
+            "title": "Funko POP! Bleach - Thousand-Year Blood War - Ichigo",
+            "link": "https://www.amazon.it/Funko-Pop-Animation-Thousand-Year-Merchandising/dp/B08HJB7L6G/ref=asc_df_B08HJB7L6G?mcid=22ea3f6af12634cdb0a2d6abc96ab2c5&tag=googshopit-21&linkCode=df0&hvadid=810816101955&hvpos=&hvnetw=g&hvrand=11093059771871463389&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9213647&hvtargid=pla-2494112671187&hvcampaign=23312875342&hvocijid=11093059771871463389-B08HJB7L6G-&hvexpln=0&th=1",
+            "image": "https://molaserfriki.com/75867-large_default/funko-pop-demi-hollowfied-ichigo-2575-bleach.jpg"
         },
         {
             "title": "Essential Parfums - Discovery Set",
