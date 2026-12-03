@@ -1,19 +1,19 @@
 const wishlistData = {
     "products": [
         {
-            "title": "Citizen Metropolitan Crono - CA4590-81A",
+            "title": "CITIZEN - Metropolitan Crono - CA4590-81A",
             "link": "https://www.citizen.it/collezione/22-of/104-metropolitan/ca4590/ca4590-81a",
             "image": "https://media.citizen.it/ImgOriginal/citizen_CA4590-81A_01_2000x2000.jpg"
         },
         {
-            "title": "Oakley Stunt Devil",
+            "title": "Oakley - Stunt Devil",
             "link": "https://www.occhialando.it/occhiali-da-sole/oakley-oo-9517-stunt-devil-951704-occhiale-da-sole-unisex-rettangolare?gad_source=1&gad_campaignid=17339630839&gbraid=0AAAAADsJa-PwEpiSaTUN4sarJdk-tIA3y&gclid=Cj0KCQiAw8TYBhCLARIsAORGCx5kxdldT0tjwkypcxgNdd56FvgfPNz5SmxF9U5pF3ZHZE0QyX_x4NAaAg8JEALw_wcB",
             "image": "https://www.otticasm.com/media/catalog/product/cache/all/small_image/1200x800/129246a25eb2c111236d81eb364eda2b/0/o/0oo9517__951704__p21__shad__qt.jpg"
         },
         {
-            "title": "Logitech Desk Mat",
-            "link": "https://amzn.eu/d/0bM61ML6",
-            "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/510xGGdgocL._AC_SL1500_.jpg"
+            "title": "RHUN - Sneakers 2020 Treble Black Nylon",
+            "link": "https://rhun.eu/products/sneakers-2020-treble-black-canvas-2?variant=43153619714187",
+            "image": "https://rhun.eu/cdn/shop/files/IMG_8634.jpg?v=1746011476&width=3000"
         },
         {
             "title": "HOTO Cordless Vacuum and Blower",
