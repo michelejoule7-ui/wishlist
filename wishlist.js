@@ -31,9 +31,9 @@ const wishlistData = {
             "image": "https://store.inter.it/images/inter/products/large/IN26A01.webp"
         },
         {
-            "title": "KeySmart Mini - Keychain",
-            "link": "https://amzn.eu/d/05ZxS2U5",
-            "image": "https://m.media-amazon.com/images/I/71EnQ0Oen8L._AC_AIweblab1392912,T3_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock"
+            "title": "Funko POP! Naruto Shippuden - Pain (Glows-in-the-Dark)",
+            "link": "https://www.vinted.it/items/8324393196-pain-almighty-push",
+            "image": "https://m.media-amazon.com/images/I/51wmtcdqeqL._SL500_.jpg"
         },
         {
             "title": "Logitech MX Master 4 - Mouse",
