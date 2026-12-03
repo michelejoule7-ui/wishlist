@@ -26,9 +26,9 @@ const wishlistData = {
             "image": "https://mangayo.it/64439-full_default/weekly-shonen-jump-21-2009-bleach.jpg"
         },
         {
-            "title": "Nike Mind 001",
-            "link": "https://www.nike.com/it/t/mules-nike-mind-001-pregame-uomo-VsgNvUzI/HQ4307-600",
-            "image": "https://static.nike.com/a/images/t_default/48192cff-85b1-49ea-bf56-f35a571964ec/W+NIKE+MIND+001.png"
+            "title": "INTER - Maglia Gara Home Stadium 26-27",
+            "link": "https://store.inter.it/it/inter-maglia-gara-home-stadium-26-27",
+            "image": "https://store.inter.it/images/inter/products/large/IN26A01.webp"
         },
         {
             "title": "KeySmart Mini - Keychain",
