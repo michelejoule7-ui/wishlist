@@ -21,14 +21,14 @@ const wishlistData = {
             "image": "https://molaserfriki.com/75867-large_default/funko-pop-demi-hollowfied-ichigo-2575-bleach.jpg"
         },
         {
-            "title": "Essential Parfums - Discovery Set",
-            "link": "https://www.essentialparfums.com/en/products/discovery-set",
-            "image": "https://www.rivieraprofumi.com/wp-content/uploads/2024/03/New_Discovery_Set_Essential_12_fragranze.jpg"
+            "title": "Weekly Shonen Jump - Bleach n°21 (2009)",
+            "link": "https://www.vinted.it/items/9270904669-bleach-cover-weekly-shonen-jump-ndeg21-2009",
+            "image": "https://mangayo.it/64439-full_default/weekly-shonen-jump-21-2009-bleach.jpg"
         },
         {
-            "title": "UGREEN Nexode 100W - Charger",
-            "link": "https://amzn.eu/d/0dsqOx3G",
-            "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51zf6XiV-3L._AC_SL1500_.jpg"
+            "title": "Nike Mind 001",
+            "link": "https://www.nike.com/it/t/mules-nike-mind-001-pregame-uomo-VsgNvUzI/HQ4307-600",
+            "image": "https://static.nike.com/a/images/t_default/48192cff-85b1-49ea-bf56-f35a571964ec/W+NIKE+MIND+001.png"
         },
         {
             "title": "KeySmart Mini - Keychain",
