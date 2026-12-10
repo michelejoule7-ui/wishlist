@@ -39,6 +39,11 @@ const wishlistData = {
             "title": "SMEG x 24Bottles Mirror",
             "link": "https://24bottles.com/it/products/clima-bottle-smeg-x-24bottles-mirror-500-ml?_gl=1*12oktzj*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAuOnYBhA1EiwAH9Hv_GYFlakVAUg6PD8cLehIHe0ln70Uvae3uH5nFT2-klQnu-5nCYbC5BoC4gQQAvD_BwE&gbraid=0AAAAADCslrskUKiLD5pJnJWRiXbq07cJl",
             "image": "https://m.media-amazon.com/images/I/41CLbtagqzL._AC_UF894,1000_QL80_.jpg"
+        },
+        {
+            "title": "SMEG - Orange Bottle Tie",
+            "link": "https://24bottles.com/it/products/accessories-bottle-tie-total-orange?_gl=1*15mg00p*_up*MQ..&gclid=CjwKCAiAuOnYBhA1EiwAH9Hv_GYFlakVAUg6PD8cLehIHe0ln70Uvae3uH5nFT2-klQnu-5nCYbC5BoC4gQQAvD_BwE&gbraid=0AAAAADCslrskUKiLD5pJnJWRiXbq07cJl",
+            "image": "https://24bottles.com/cdn/shop/files/000437_24Bottles_Orange_Bottle_Tie_01_4cb20e26-ae4c-498e-8fb2-ce58cf65119c.png?v=1789010908&width=2048"
         }
     ]
 }
