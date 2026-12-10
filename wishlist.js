@@ -34,6 +34,11 @@ const wishlistData = {
             "title": "Funko POP! Naruto Shippuden - Pain (Glows-in-the-Dark)",
             "link": "https://www.vinted.it/items/8324393196-pain-almighty-push",
             "image": "https://m.media-amazon.com/images/I/51wmtcdqeqL._SL500_.jpg"
+        },
+        {
+            "title": "SMEG x 24Bottles Mirror",
+            "link": "https://24bottles.com/it/products/clima-bottle-smeg-x-24bottles-mirror-500-ml?_gl=1*12oktzj*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAuOnYBhA1EiwAH9Hv_GYFlakVAUg6PD8cLehIHe0ln70Uvae3uH5nFT2-klQnu-5nCYbC5BoC4gQQAvD_BwE&gbraid=0AAAAADCslrskUKiLD5pJnJWRiXbq07cJl",
+            "image": "https://m.media-amazon.com/images/I/41CLbtagqzL._AC_UF894,1000_QL80_.jpg"
         }
     ]
 }
