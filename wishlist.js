@@ -41,6 +41,11 @@ const wishlistData = {
             "image": "https://m.media-amazon.com/images/I/41CLbtagqzL._AC_UF894,1000_QL80_.jpg"
         },
         {
+            "title": "24Bottles Cutlery Set",
+            "link": "https://24bottles.com/it/products/cutlery-set?_pos=1&_psq=cutlery&_psid=ff7500206&_ss=e&_gl=1*16hw1cd*_up*MQ..&gclid=CjwKCAiAuOnYBhA1EiwAH9Hv_GYFlakVAUg6PD8cLehIHe0ln70Uvae3uH5nFT2-klQnu-5nCYbC5BoC4gQQAvD_BwE&gbraid=0AAAAADCslrskUKiLD5pJnJWRiXbq07cJl",
+            "image": "https://24bottles.com/cdn/shop/files/001669_24Bottles_Steel_Cutlery_Set_05.png?v=1789028515&width=2000"
+        },
+        {
             "title": "SMEG - Orange Bottle Tie",
             "link": "https://24bottles.com/it/products/accessories-bottle-tie-total-orange?_gl=1*15mg00p*_up*MQ..&gclid=CjwKCAiAuOnYBhA1EiwAH9Hv_GYFlakVAUg6PD8cLehIHe0ln70Uvae3uH5nFT2-klQnu-5nCYbC5BoC4gQQAvD_BwE&gbraid=0AAAAADCslrskUKiLD5pJnJWRiXbq07cJl",
             "image": "https://24bottles.com/cdn/shop/files/000437_24Bottles_Orange_Bottle_Tie_01_4cb20e26-ae4c-498e-8fb2-ce58cf65119c.png?v=1789010908&width=2048"
