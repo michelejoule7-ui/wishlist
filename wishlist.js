@@ -54,6 +54,11 @@ const wishlistData = {
             "title": "LEGO - PlayStation",
             "link": "https://www.lego.com/it-it/product/playstation-72306?ef_id=CjwKCAiA2-7YBhAJEiwAsJQcKTazAaEiCzmTBW-ommQRTMkm1Ui_l0klmldT7nOcjBAhJdAEJBa68RoCqukQAvD_BwE:G:s&s_kwcid=AL!933!3!!!!x!!!19828283738!&cmp=KAC-INI-GOOGEU-GO-IT_GL-IT-RE-SP-BUY-CREATE-MB_ALWAYS_ON-SHOP-BP-PMAX-ALL-CIDNA00000-PMAX-HP&gclsrc=aw.ds&gad_source=1&gad_campaignid=19820700696&gbraid=0AAAAADESMXId8zqiwKayepT4DZs1wD088&gclid=CjwKCAiA2-7YBhAJEiwAsJQcKTazAaEiCzmTBW-ommQRTMkm1Ui_l0klmldT7nOcjBAhJdAEJBa68RoCqukQAvD_BwE",
             "image": "https://www.lego.com/cdn/cs/set/assets/blt59f8e9c961cb7e14/72306_Prod.png?fit=bounds&format=jpg&quality=80&width=1500&height=1500&dpr=1"
+        },
+        {
+            "title": "BANDAI - Gundam 1/144 Mighty Strike Freedom",
+            "link": "https://www.amazon.it/BANDAI-Gundam-Mighty-Strike-Freedom/dp/B0CT9THRZZ/ref=sr_1_28?__mk_it_IT=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=18HJBDHDCZYOL&dib=eyJ2IjoiMSJ9.Zlk-blaLWucBEtKhWiH9hDFsSHUaE39r4sgJDBHuIEQefrZMvrgdzhvoEav5b32edX9Jdn1XgQVgQR7pkHzpkisd_KuHn9gpyiE4VN6IuVVDlxFUQUa9fNQaECgmhSnYOiaqIiJQuhje0eHbGRBv2D6Tau9Rp1oWwqGugPstPxNNZ_nP8jDtCo5Nr_AiLt2_yScjLfzWiZzWqfVTnlz2X0jf9X6W0EyXleOUyXUv3PM0VnYvu0FxTaIIfPPU9LuU-UozE8ELXl_cWEZN2-Z7NKXs25QBZH7Ls6R031xSQSE.mEnpPkoEBm1WZqZbnxJLyMZR_iyOQLf2o4kuN-VOqRc&dib_tag=se&keywords=GUNDAM&qid=1797003917&s=toys&sprefix=gundam%2Ctoys%2C168&sr=1-28",
+            "image": "https://m.media-amazon.com/images/I/71XZPwHZRQL._AC_UF1000,1000_QL80_.jpg"
         }
     ]
 }
