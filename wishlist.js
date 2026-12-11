@@ -49,6 +49,11 @@ const wishlistData = {
             "title": "SMEG - Orange Bottle Tie",
             "link": "https://24bottles.com/it/products/accessories-bottle-tie-total-orange?_gl=1*15mg00p*_up*MQ..&gclid=CjwKCAiAuOnYBhA1EiwAH9Hv_GYFlakVAUg6PD8cLehIHe0ln70Uvae3uH5nFT2-klQnu-5nCYbC5BoC4gQQAvD_BwE&gbraid=0AAAAADCslrskUKiLD5pJnJWRiXbq07cJl",
             "image": "https://24bottles.com/cdn/shop/files/000437_24Bottles_Orange_Bottle_Tie_01_4cb20e26-ae4c-498e-8fb2-ce58cf65119c.png?v=1789010908&width=2048"
+        },
+        {
+            "title": "LEGO - PlayStation",
+            "link": "https://www.lego.com/it-it/product/playstation-72306?ef_id=CjwKCAiA2-7YBhAJEiwAsJQcKTazAaEiCzmTBW-ommQRTMkm1Ui_l0klmldT7nOcjBAhJdAEJBa68RoCqukQAvD_BwE:G:s&s_kwcid=AL!933!3!!!!x!!!19828283738!&cmp=KAC-INI-GOOGEU-GO-IT_GL-IT-RE-SP-BUY-CREATE-MB_ALWAYS_ON-SHOP-BP-PMAX-ALL-CIDNA00000-PMAX-HP&gclsrc=aw.ds&gad_source=1&gad_campaignid=19820700696&gbraid=0AAAAADESMXId8zqiwKayepT4DZs1wD088&gclid=CjwKCAiA2-7YBhAJEiwAsJQcKTazAaEiCzmTBW-ommQRTMkm1Ui_l0klmldT7nOcjBAhJdAEJBa68RoCqukQAvD_BwE",
+            "image": "https://www.lego.com/cdn/cs/set/assets/blt59f8e9c961cb7e14/72306_Prod.png?fit=bounds&format=jpg&quality=80&width=1500&height=1500&dpr=1"
         }
     ]
 }
